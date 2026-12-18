@@ -12,7 +12,7 @@
 
 I build mobile and web apps. I like learning a new language by finding a problem worth solving in it. Right now, that language is **Rust**.
 
-## ⚡ On my workbench: MPX
+##  On my workbench: MPX
 
 **Change one string in an Android app. What actually needs to rebuild?**
 
@@ -20,7 +20,7 @@ I build mobile and web apps. I like learning a new language by finding a problem
 
 *In development. The goal is a faster feedback loop, backed by reproducible benchmarks and correctness checks.*
 
-## 🧰 What I’ve used in production
+##  What I’ve used in production
 
 | Area | Stack |
 | :--- | :--- |
