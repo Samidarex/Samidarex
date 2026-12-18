@@ -1,5 +1,3 @@
-<h1 align="center">Marcel Prodan</h1>
-
 <p align="center">
   <strong>Senior Software Engineer</strong><br>
   Mobile · Web · Developer tooling
