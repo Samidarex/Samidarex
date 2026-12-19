@@ -1,6 +1,6 @@
 <p align="center">
   <strong>Senior Software Engineer</strong><br>
-  Mobile · Web · Developer tooling
+  Systems · Android internals · Rust · Mobile
 </p>
 
 <p align="center">
@@ -10,7 +10,14 @@
 
 ---
 
-I build mobile and web apps, and I learn a new language by finding a real problem worth solving in it. Right now that language is **Rust**.
+I build mobile apps and the low-level tooling underneath them. I like going below the framework: how the build pipeline, the runtime and the OS actually work, and where the time goes. My language of choice for that is **Rust**.
+
+## Low-level focus
+
+- **Android internals:** ART and Dalvik bytecode, DEX layout, D8/R8, APK and AAB structure, v2/v3 signing, ART class redefinition, zygote and app startup
+- **Linux and the kernel side:** cgroups v2, namespaces and sandboxing, ELF and the 16 KB page-size change, page cache and I/O behaviour
+- **Performance engineering:** profiling down to per-thread CPU, JIT warm-up cost, memory budgets for 4 GiB machines, reproducible benchmarks
+- **Build systems:** Gradle and AGP internals, content-addressed caching, incremental compilation, byte-for-byte reproducibility
 
 ## Building now: Bolide
 
