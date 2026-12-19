@@ -4,23 +4,27 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Samidarex/mpx">Explore MPX</a> ·
-  <a href="https://www.linkedin.com/in/marcel-prodan-926054224/">Connect on LinkedIn</a>
+  <a href="https://github.com/Samidarex/bolide">Bolide</a> ·
+  <a href="https://www.linkedin.com/in/marcel-prodan-926054224/">LinkedIn</a>
 </p>
 
 ---
 
-I build mobile and web apps. I like learning a new language by finding a problem worth solving in it. Right now, that language is **Rust**.
+I build mobile and web apps, and I learn a new language by finding a real problem worth solving in it. Right now that language is **Rust**.
 
-##  On my workbench: MPX
+## Building now: Bolide
 
-**Change one string in an Android app. What actually needs to rebuild?**
+**Develop more. Build less.**
 
-[MPX](https://github.com/Samidarex/mpx) is my Rust project exploring how to shorten the wait between an Android edit and seeing it on screen. I’m measuring where build time goes and testing what work can be skipped without changing the result.
+Android developers spend minutes waiting for builds after one-line changes. [Bolide](https://github.com/Samidarex/bolide) is a Rust build engine that rebuilds only what you changed, proves the output is byte-identical to Gradle, and hands back to Gradle whenever it can't prove that.
 
-*In development. The goal is a faster feedback loop, backed by reproducible benchmarks and correctness checks.*
+- **Early pilot:** one string changed, signed release APK in **1.4 s instead of 135 s**
+- **Debug edits:** 0.3 s instead of 1.8 s, with about 27x less CPU
+- **Covers** Kotlin, React Native, Flutter and .NET MAUI, with tools for AI coding agents
 
-##  What I’ve used in production
+*Research preview, open source soon. Every number comes from a reproducible benchmark.*
+
+## What I've used in production
 
 | Area | Stack |
 | :--- | :--- |
