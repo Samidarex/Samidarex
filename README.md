@@ -21,7 +21,7 @@ I build mobile apps and the low-level tooling underneath them. I like going belo
 
 ## Building now: Bolide
 
-**Develop more. Build less.**
+**Develop more. Build faster.**
 
 Android developers spend minutes waiting for builds after one-line changes. [Bolide](https://github.com/Samidarex/bolide) is a Rust build engine that rebuilds only what you changed, proves the output is byte-identical to Gradle, and hands back to Gradle whenever it can't prove that.
 
