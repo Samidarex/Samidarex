@@ -5,7 +5,6 @@
 
 <p align="center">
   <a href="https://github.com/Samidarex/bolide">Bolide</a> ·
-  <a href="https://www.linkedin.com/in/marcel-prodan-926054224/">LinkedIn</a>
 </p>
 
 ---
